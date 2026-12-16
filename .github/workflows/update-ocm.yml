@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '17 5 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ocm/update_ocm.py', '.github/workflows/update-ocm.yml']
 permissions:
   contents: write
 concurrency: update-ocm
